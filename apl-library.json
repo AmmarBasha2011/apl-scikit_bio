@@ -1,0 +1,20 @@
+{
+  "name": "scikit_bio",
+  "package": "scikit-bio",
+  "version": "1.0.0",
+  "title": "مكتبة scikit_bio — مكتبة skbio للغة APL للغة APL",
+  "description": "مكتبة skbio للغة APL. كلمات عربية للغة APL تلف حزمة skbio.",
+  "entry": "scikit_bio_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "scikit-bio"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "scikit_bio"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-scikit_bio"
+}
